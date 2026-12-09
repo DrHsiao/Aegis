@@ -1,5 +1,7 @@
 # Aegis WAF (神盾)
 
+**類別：政府機構**　**狀態：已交付**
+
 Aegis 是一款基於 Java Netty 開發的高性能 Agentic WAF (Web Application Firewall) 代理伺服器。它旨在為企業級應用（如 IIS, Tomcat）提供透明、高效且具備 AI 偵測能力的資安防護屏障。
 
 ## 🌟 核心特色
